@@ -1,9 +1,9 @@
-import Day175 from './components/Day175';
+import Day176 from './components/Day176';
 
 function App() {
     return (
         <div>
-          <Day175 />
+          <Day176 />
         </div>
     );
 }
